@@ -67,6 +67,8 @@ function Sidbar() {
         <Link to="views_and_questions">دیدگاه و پرسش ها</Link>
         <hr className='text-gray-300'/>
         <Link to="products">محصولات</Link>
+        <hr className='text-gray-300'/>
+        <Link to="wallet">کیف پول</Link>
         </div>
       </div>
       <div className='w-3/4 border border-gray-500 p-4 rounded-2xl'>
